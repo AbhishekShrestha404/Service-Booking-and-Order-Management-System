@@ -1,3 +1,9 @@
+# Service Booking and Order Management System
+
+MVP 01 is runnable locally. See [setup instructions](docs/mvp/setup.md) and the [database schema](docs/mvp/schema.md). The original assessment follows below.
+
+---
+
 FOURTEEN ZONES TECHNOLOGY PL
 FULL-STACK DEVELOPER – TECHNICAL ASSESSMENT
 Position: Full-Stack Developer (Python + React/Next.js)
