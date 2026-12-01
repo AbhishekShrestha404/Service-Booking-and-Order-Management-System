@@ -22,3 +22,16 @@ class UserRead(BaseModel):
     full_name: str
     role: Literal["CUSTOMER", "ADMIN"]
     created_at: datetime
+
+
+class LoginRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    email: EmailStr
+    password: str
+
+
+class TokenResponse(BaseModel):
+    access_token: str
+    token_type: Literal["bearer"] = "bearer"
+    expires_in: int
